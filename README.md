@@ -1,23 +1,23 @@
 # Cephanelik Takip
 
-Cephanelik mal sorumluları için, internete bağlanmadan çalışan tek dosyalık kayıt ve evrak uygulaması.
+> **HİZMETE ÖZEL** — Bu repo gizli tutulmalı, yetkisiz kişilerle paylaşılmamalıdır.
 
-## Ne yapar?
-- Depo kontrolü (iki haftada bir), mühimmat giriş/çıkış, sayım ve 6 aylık kontrol kayıtlarını tutar.
-- Stok, NPA, kapasite, müşterek depolama, ısı-nem, gecikme, depolama ömrü ve atışı men uyarıları verir.
-- EK-5, EK-6, EK-7, EK-8, EK-9, EK-10, EK-11, sayım tutanağı, durum raporu ve aylık raporu PDF olarak hazırlar.
-- Örnek mod, resimli kullanım kılavuzu, PIN kilidi, yedek alma ve yedek birleştirme.
+Cephanelik mal sorumluları için, internete bağlanmadan çalışan tek dosyalık kayıt ve evrak uygulaması (KKTT 9-1300-1-20 (A) esaslarına göre).
 
 ## Kullanım
-1. `index.html` dosyasını telefonda veya bilgisayarda Chrome / Edge ile açın.
-2. **Diğer → Ayarlar → Veri paketini yükle** ile `cephanelik_veri_paketi.json` dosyasını bir kez yükleyin.
-3. **Başlayalım** ile cephaneliği ve mühimmatı ekleyin.
+`index.html` dosyasını indirip telefonda veya bilgisayarda Chrome / Edge ile açın. Kurulum gerekmez; açılışta **Başlayalım** ile cephaneliği ve mühimmatı ekleyin. Uygulamanın içinde resimli kullanım kılavuzu, örnek mod ve örnek evraklar vardır (**Diğer** menüsü).
 
-## Veri paketi hakkında
-Talimnameden alınan bilgiler (mühimmat kataloğu, form şablonları, kurallar, kılavuz görselleri) **HİZMETE ÖZEL** olduğu için bu repoda bulunmaz. Bu bilgiler ayrı bir veri paketi dosyasıyla birlik içinde dağıtılır. Veri paketi ve kayıt yedekleri bu repoya eklenmemelidir (`.gitignore`).
+## Neler var?
+- Depo kontrolü (iki haftada bir), mühimmat giriş/çıkış, sayım, 6 aylık emniyet kontrolü
+- EK-18 mühimmat kataloğu (1041 kalem)
+- Stok, NPA, kapasite, müşterek depolama (Çizelge 5-1), ısı-nem, gecikme, depolama ömrü ve atışı men uyarıları
+- PDF: EK-5, EK-6, EK-7, EK-8, EK-9, EK-10, EK-11, sayım tutanağı, durum raporu, aylık rapor
+- PIN kilidi, yedek alma / yükleme, başka cihazın yedeğini birleştirme
 
-Uygulama internete bağlanmaz; kayıtlar yalnızca kullanılan cihazın tarayıcısında saklanır. Resmi kayıt, ıslak imzalı formlardır.
+## Notlar
+- Kayıtlar yalnızca kullanılan cihazın tarayıcısında saklanır; haftada bir **Ayarlar → Yedek al**.
+- Resmi kayıt, ıslak imzalı formlardır. Katalog değerleri talimnameden otomatik okunmuştur; kullanılan mühimmatın değerini EK-18 ile bir kez karşılaştırın.
 
-## Kullanılan açık kaynak bileşenler
+## Açık kaynak bileşenler
 - [jsPDF](https://github.com/parallax/jsPDF) (MIT)
 - Liberation Serif yazı tipi (SIL Open Font License 1.1)
